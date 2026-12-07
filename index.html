@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengantar Ilmu Hukum (PIH) — Infografis Edukatif Interaktif</title>
+    
+    <!-- Google Fonts: Playfair Display (Serif Klasik) & Inter (Sans-Serif Bersih) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Tema Editorial Hukum di Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#091322',
+                            900: '#0F1E36',
+                            800: '#182C4D',
+                            700: '#243E66',
+                        },
+                        gold: {
+                            600: '#A67F38',
+                            500: '#C5A059',
+                            400: '#D6B87A',
+                            100: '#F7F1E3',
+                        },
+                        paper: '#FAF9F6',
+                        ink: '#1E293B',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Kustomisasi halus untuk scrollbar dan transisi elemen interaktif */
+        body {
+            background-color: #FAF9F6;
+            color: #1E293B;
+        }
+        .triangle-node {
+            transition: all 0.25s ease;
+            cursor: pointer;
+        }
+        .triangle-node:hover {
+            transform: scale(1.06);
+        }
+        .pyramid-tier {
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .pyramid-tier:hover {
+            transform: translateY(-2px);
+        }
+        /* Pola halus untuk Hero Section */
+        .hero-pattern {
+            background-image: radial-gradient(rgba(197, 160, 89, 0.14) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- Indikator Progres Membaca di Bagian Paling Atas Layar -->
+    <div id="reading-progress-container" class="fixed top-0 left-0 w-full h-1.5 bg-navy-900/10 z-50">
+        <div id="reading-progress-bar" class="h-full bg-gold-500 w-0 transition-all duration-100 ease-out"></div>
+    </div>
+
+    <!-- Navigasi Sticky -->
+    <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md text-white border-b border-gold-500/25 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo & Judul Singkat -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-9 h-9 rounded-lg bg-gold-500/15 border border-gold-500/40 flex items-center justify-center group-hover:bg-gold-500/25 transition">
+                        <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l-7 4m7-4l7 4M5 7l-2 7a4 4 0 004 3 4 4 0 004-3L9 7M19 7l-2 7a4 4 0 004 3 4 4 0 004-3l-2-7M8 21h8" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg tracking-wide text-white block leading-none">PIH</span>
+                        <span class="text-[10px] uppercase tracking-widest text-gold-400 font-medium">Pengantar Ilmu Hukum</span>
+                    </div>
+                </a>
+
+                <!-- Tautan Navigasi Desktop -->
+                <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+                    <a href="#definisi" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">1. Definisi</a>
+                    <a href="#tujuan" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">2. Tujuan</a>
+                    <a href="#unsur" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">3. Unsur</a>
+                    <a href="#sumber" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">4. Sumber</a>
+                    <a href="#klasifikasi" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">5. Klasifikasi</a>
+                    <a href="#sistem" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">6. Sistem</a>
+                    <span class="h-4 w-px bg-white/20 mx-1"></span>
+                    <a href="#media" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">Media</a>
+                    <a href="#glosarium" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/5 transition">Glosarium</a>
+                    <a href="#kuis" class="ml-1 px-4 py-2 rounded-lg bg-gold-500 text-navy-950 font-semibold hover:bg-gold-400 transition shadow-sm">Kuis PIH</a>
+                </nav>
+
+                <!-- Tombol Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu Navigasi" class="lg:hidden p-2 rounded-lg text-slate-200 hover:text-gold-400 hover:bg-white/10 transition">
+                    <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-950 border-t border-white/10 px-4 pt-2 pb-4 space-y-1">
+            <a href="#definisi" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">1. Definisi Hukum</a>
+            <a href="#tujuan" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">2. Tujuan Hukum</a>
+            <a href="#unsur" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">3. Unsur-unsur Hukum</a>
+            <a href="#sumber" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">4. Sumber Hukum & Hierarki</a>
+            <a href="#klasifikasi" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">5. Klasifikasi Hukum</a>
+            <a href="#sistem" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">6. Sistem Hukum di Dunia</a>
+            <a href="#media" class="mobile-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-400">Infografis & Video PIH</a>
+            <div class="border-t border-white/10 my-2 pt-2 flex gap-2">
+                <a href="#glosarium" class="mobile-link flex-1 text-center px-3 py-2.5 rounded-lg text-sm border border-gold-500/40 text-gold-400 hover:bg-gold-500/10">Glosarium</a>
+                <a href="#kuis" class="mobile-link flex-1 text-center px-3 py-2.5 rounded-lg text-sm bg-gold-500 text-navy-950 font-semibold hover:bg-gold-400">Kuis PIH</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="relative bg-navy-900 text-white overflow-hidden hero-pattern">
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-transparent to-navy-900/95 pointer-events-none"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Kolom Teks Hero -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/15 border border-gold-500/35 text-gold-400 text-xs font-semibold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                        Infografis Edukatif Interaktif
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
+                        Pengantar Ilmu Hukum <span class="text-gold-400">(PIH)</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Fondasi dasar dan gerbang utama untuk memahami ilmu hukum secara menyeluruh. Pelajari hakikat, tujuan, unsur, sumber, klasifikasi, hingga sistem hukum di dunia melalui visualisasi interaktif yang ringkas dan mudah dipahami.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#definisi" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 text-navy-950 font-semibold hover:bg-gold-400 transition shadow-lg shadow-gold-500/20">
+                            <span>Mulai Pelajari 6 Pilar</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </a>
+                        <a href="#kuis" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white border border-white/20 font-semibold hover:bg-white/15 transition">
+                            <span>Uji Pemahaman (Kuis)</span>
+                        </a>
+                    </div>
+                    <!-- Ringkasan Cepat 6 Pilar -->
+                    <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 pt-6 border-t border-white/10 text-center">
+                        <a href="#definisi" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 transition">
+                            <div class="text-gold-400 font-serif font-bold text-sm">01</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">Definisi</div>
+                        </a>
+                        <a href="#tujuan" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 transition">
+                            <div class="text-gold-400 font-serif font-bold text-sm">02</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">Tujuan</div>
+                        </a>
+                        <a href="#unsur" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 transition">
+                            <div class="text-gold-400 font-serif font-bold text-sm">03</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">Unsur</div>
+                        </a>
+                        <a href="#sumber" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 transition">
+                            <div class="text-gold-400 font-serif font-bold text-sm">04</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">Sumber</div>
+                        </a>
+                        <a href="#klasifikasi" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 transition">
+                            <div class="text-gold-400 font-serif font-bold text-sm">05</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">Klasifikasi</div>
+                        </a>
+                        <a href="#sistem" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 transition">
+                            <div class="text-gold-400 font-serif font-bold text-sm">06</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">Sistem</div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Ilustrasi SVG Timbangan Keadilan -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm bg-navy-800/70 border border-gold-500/30 rounded-3xl p-8 shadow-2xl backdrop-blur-sm">
+                        <div class="absolute -top-3 -right-3 bg-gold-500 text-navy-950 text-xs font-bold px-3 py-1 rounded-full shadow">
+                            Fiat Justitia
+                        </div>
+                        <svg viewBox="0 0 260 240" class="w-full h-auto drop-shadow-lg" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Timbangan Keadilan">
+                            <!-- Lingkaran Dekoratif -->
+                            <circle cx="130" cy="115" r="95" stroke="#C5A059" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="6 6"/>
+                            <circle cx="130" cy="115" r="72" fill="#0F1E36" fill-opacity="0.6"/>
+                            <!-- Tiang Utama Timbangan -->
+                            <rect x="125" y="42" width="10" height="145" rx="5" fill="url(#goldGrad)"/>
+                            <!-- Alas Timbangan -->
+                            <path d="M85 198C85 190 95 184 130 184C165 184 175 190 175 198H85Z" fill="url(#goldGrad)"/>
+                            <rect x="75" y="198" width="110" height="10" rx="5" fill="#A67F38"/>
+                            <!-- Puncak Tiang -->
+                            <circle cx="130" cy="38" r="10" fill="#D6B87A" stroke="#0F1E36" stroke-width="3"/>
+                            <!-- Palang Horizontal -->
+                            <path d="M52 68C80 58 180 58 208 68" stroke="#D6B87A" stroke-width="6" stroke-linecap="round"/>
+                            <!-- Tali & Piringan Kiri -->
+                            <line x1="60" y1="68" x2="38" y2="128" stroke="#C5A059" stroke-width="2"/>
+                            <line x1="60" y1="68" x2="82" y2="128" stroke="#C5A059" stroke-width="2"/>
+                            <path d="M32 128H88C88 144 76 154 60 154C44 154 32 144 32 128Z" fill="url(#goldGrad)"/>
+                            <!-- Tali & Piringan Kanan -->
+                            <line x1="200" y1="68" x2="178" y2="128" stroke="#C5A059" stroke-width="2"/>
+                            <line x1="200" y1="68" x2="222" y2="128" stroke="#C5A059" stroke-width="2"/>
+                            <path d="M172 128H228C228 144 216 154 200 154C184 154 172 144 172 128Z" fill="url(#goldGrad)"/>
+                            <!-- Gradien Emas -->
+                            <defs>
+                                <linearGradient id="goldGrad" x1="0" y1="0" x2="260" y2="240" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#E5CC94"/>
+                                    <stop offset="0.5" stop-color="#C5A059"/>
+                                    <stop offset="1" stop-color="#9E7630"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="mt-4 text-center border-t border-white/10 pt-4">
+                            <p class="font-serif italic text-gold-400 text-sm">"Ubi Societas Ibi Ius"</p>
+                            <p class="text-xs text-slate-300 mt-1">Di mana ada masyarakat, di situ ada hukum — Marcus Tullius Cicero</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTEN UTAMA -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN MEDIA: INFOGRAFIS & VIDEO PENJELASAN PIH -->
+        <!-- =================================================================== -->
+        <section id="media" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Ringkasan Visual & Audio-Visual</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Infografis & Video Penjelasan</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Simak peta konsep visual 6 pilar dasar Pengantar Ilmu Hukum serta video pembahasan komprehensif sebelum mendalami tiap bagian.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Kartu 1: Foto Infografis (Rasio 16:9 Terkunci agar Tidak Terpotong/Kacau) -->
+                <div class="lg:col-span-6 bg-white rounded-2xl p-3.5 sm:p-6 shadow-sm border border-slate-200/80 flex flex-col">
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <div class="inline-flex items-center gap-2 text-navy-900 font-semibold text-sm">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+                            Poster Infografis PIH
+                        </div>
+                        <button type="button" onclick="openInfographicModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-100 text-gold-600 hover:bg-gold-500 hover:text-navy-950 text-xs font-semibold transition">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm0-11v6m-3-3h6" />
+                            </svg>
+                            <span>Perbesar</span>
+                        </button>
+                    </div>
+
+                    <div onclick="openInfographicModal()" class="group relative w-full aspect-video overflow-hidden rounded-xl border border-slate-200 bg-paper cursor-zoom-in">
+                        <img
+                            id="pih-infographic-img"
+                            src="https://drive.google.com/thumbnail?id=1OiNI2utSDZENMTU-U6Bg5nUXD7mnK03X&sz=w1600"
+                            alt="Infografis Pengantar Ilmu Hukum (PIH): Memahami Dasar-Dasar Hukum"
+                            class="w-full h-full object-contain transition duration-300 group-hover:scale-[1.02]"
+                            loading="lazy"
+                            onerror="this.onerror=null; this.src='https://placehold.co/1280x720/0F1E36/D6B87A?text=Infografis+Pengantar+Ilmu+Hukum+(PIH)';"
+                        >
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-slate-600 mt-4 leading-relaxed">
+                        Rangkuman visual 6 fondasi studi hukum: <strong>Definisi, Tujuan, Unsur-unsur, Sumber, Klasifikasi,</strong> dan <strong>Sistem Hukum</strong>. Klik gambar untuk membaca dalam ukuran penuh.
+                    </p>
+                </div>
+
+                <!-- Kartu 2: Video Penjelasan PIH (Rasio Asli 16:9 Proporsional & Bisa Diperbesar) -->
+                <div class="lg:col-span-6 bg-navy-900 text-white rounded-2xl p-3.5 sm:p-6 shadow-lg border border-gold-500/25 flex flex-col">
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <div class="inline-flex items-center gap-2 text-white font-semibold text-sm">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold-400"></span>
+                            Video Bedah Materi PIH
+                        </div>
+                        <button type="button" onclick="openVideoModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-500/20 text-gold-400 hover:bg-gold-500 hover:text-navy-950 border border-gold-500/40 text-xs font-semibold transition">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+                            </svg>
+                            <span>Perbesar</span>
+                        </button>
+                    </div>
+
+                    <!-- Frame Video 16:9 dengan Penyesuaian Skala Otomatis agar Tidak Ter-zoom di Layar Kecil -->
+                    <div id="pih-video-wrapper" class="relative w-full aspect-video overflow-hidden rounded-xl border border-white/15 bg-navy-950">
+                        <iframe
+                            id="pih-video-iframe"
+                            class="absolute top-0 left-0 border-0"
+                            src="https://drive.google.com/file/d/1Ln9id7qQRtREOyfE34BE6IYWoZbcsrbm/preview"
+                            title="Video Penjelasan Pengantar Ilmu Hukum"
+                            allow="autoplay; fullscreen; picture-in-picture"
+                            allowfullscreen
+                            loading="lazy"
+                        ></iframe>
+                    </div>
+
+                    <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        <p>
+                            Cakupan video: <strong class="text-white">Hakikat Hukum, Subjek & Objek, Sumber & Kaidah, Mazhab Hukum,</strong> serta <strong class="text-white">Sistem Hukum Global</strong>.
+                        </p>
+                        <button type="button" onclick="openVideoModal()" class="inline-flex items-center gap-1 text-gold-400 hover:text-gold-300 font-semibold text-xs shrink-0 transition">
+                            <span>Layar Besar</span>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN 1: DEFINISI HUKUM -->
+        <!-- =================================================================== -->
+        <section id="definisi" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Pilar 01</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Definisi Hukum</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Memahami hakikat hukum sebagai seperangkat norma pengatur kehidupan bermasyarakat beserta pandangan para ahli terkemuka.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Pengertian Umum & Ciri-Ciri -->
+                <div class="lg:col-span-5 bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-navy-900 font-semibold text-sm mb-3">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+                            Pengertian Secara Umum
+                        </div>
+                        <p class="text-slate-700 leading-relaxed text-sm sm:text-base mb-6">
+                            <strong>Hukum</strong> adalah himpunan peraturan (perintah dan larangan) yang mengatur tata tertib kehidupan bermasyarakat, dibuat oleh lembaga berwenang, bersifat memaksa, dan memuat sanksi tegas bagi pelanggarnya.
+                        </p>
+                        
+                        <h3 class="font-serif font-bold text-lg text-navy-900 mb-3">Ciri-ciri Utama Hukum</h3>
+                        <ul class="space-y-3 text-sm text-slate-700">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-100 text-gold-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                <span>Berisi <strong>perintah</strong> (keharusan) dan <strong>larangan</strong> yang jelas.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-100 text-gold-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                <span>Perintah atau larangan tersebut <strong>harus dipatuhi</strong> oleh setiap orang.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-100 text-gold-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                <span>Memiliki <strong>sanksi hukum yang tegas</strong> dan nyata bagi siapa pun yang melanggar.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-100 text-gold-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+                                <span>Bersifat <strong>mengatur sekaligus memaksa</strong> demi ketertiban umum.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tab Interaktif Pendapat Para Ahli -->
+                <div class="lg:col-span-7 bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-lg flex flex-col">
+                    <div class="flex items-center justify-between mb-5">
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Definisi Menurut Para Ahli</h3>
+                        <span class="text-xs text-gold-400 bg-gold-500/15 px-3 py-1 rounded-full border border-gold-500/30">Klik nama ahli</span>
+                    </div>
+
+                    <!-- Tombol Tab Ahli -->
+                    <div id="expert-tabs" class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6">
+                        <button data-expert="sudikno" class="expert-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-gold-500 text-navy-950">Prof. Sudikno</button>
+                        <button data-expert="utrecht" class="expert-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white/10 text-slate-200 hover:bg-white/20">E. Utrecht</button>
+                        <button data-expert="amin" class="expert-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white/10 text-slate-200 hover:bg-white/20">S.M. Amin</button>
+                        <button data-expert="kant" class="expert-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white/10 text-slate-200 hover:bg-white/20">Immanuel Kant</button>
+                    </div>
+
+                    <!-- Konten Dinamis Ahli -->
+                    <div id="expert-content" class="bg-navy-800/80 border border-white/10 rounded-xl p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div id="expert-initials" class="w-12 h-12 rounded-full bg-gold-500/20 border border-gold-400 text-gold-400 font-serif font-bold text-lg flex items-center justify-center shrink-0">SM</div>
+                                <div>
+                                    <h4 id="expert-name" class="font-serif text-xl font-bold text-white">Prof. Dr. Sudikno Mertokusumo, S.H.</h4>
+                                    <p id="expert-role" class="text-xs text-gold-400">Pakar Hukum Indonesia & Guru Besar UGM</p>
+                                </div>
+                            </div>
+                            <blockquote id="expert-quote" class="text-slate-200 italic text-base sm:text-lg leading-relaxed border-l-4 border-gold-500 pl-4 my-4">
+                                "Hukum adalah keseluruhan kumpulan peraturan-peraturan atau kaidah-kaidah dalam suatu kehidupan bersama: keseluruhan peraturan tentang tingkah laku yang berlaku dalam suatu kehidupan bersama, yang dapat dipaksakan pelaksanaannya dengan suatu sanksi."
+                            </blockquote>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-white/10">
+                            <span class="text-xs uppercase tracking-wider text-gold-400 font-semibold">Penekanan Utama:</span>
+                            <p id="expert-focus" class="text-sm text-slate-300 mt-1">
+                                Menekankan hukum sebagai kaidah hidup bersama yang pelaksanaannya dapat dipaksakan melalui sanksi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN 2: TUJUAN HUKUM (SEGITIGA GUSTAV RADBRUCH) -->
+        <!-- =================================================================== -->
+        <section id="tujuan" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Pilar 02</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Tujuan Hukum</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Menurut filsuf hukum <strong>Gustav Radbruch</strong>, hukum harus memenuhi tiga nilai dasar (<em>Idee des Rechts</em>). Klik setiap sudut segitiga untuk melihat penjelasan dan contoh kasusnya.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Diagram Interaktif Segitiga Radbruch -->
+                <div class="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 flex flex-col items-center">
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-4">Klik Sudut Segitiga Interaktif</div>
+                    <svg viewBox="0 0 400 340" class="w-full max-w-md h-auto select-none" role="img" aria-label="Diagram Segitiga Tujuan Hukum Gustav Radbruch">
+                        <!-- Garis Segitiga -->
+                        <polygon points="200,55 65,275 335,275" fill="#F7F1E3" stroke="#C5A059" stroke-width="3" stroke-linejoin="round"/>
+                        <!-- Teks Tengah -->
+                        <text x="200" y="195" text-anchor="middle" class="fill-navy-900 font-serif font-bold text-sm">3 Nilai Dasar</text>
+                        <text x="200" y="214" text-anchor="middle" class="fill-slate-600 text-xs">Gustav Radbruch</text>
+
+                        <!-- Sudut 1: Keadilan (Atas) -->
+                        <g id="node-keadilan" class="triangle-node" onclick="selectTujuan('keadilan')">
+                            <circle cx="200" cy="55" r="42" fill="#0F1E36" stroke="#C5A059" stroke-width="4" class="node-circle"/>
+                            <text x="200" y="52" text-anchor="middle" class="fill-white font-bold text-xs">KEADILAN</text>
+                            <text x="200" y="67" text-anchor="middle" class="fill-gold-400 text-[10px]">Teori Etis</text>
+                        </g>
+
+                        <!-- Sudut 2: Kepastian Hukum (Kiri Bawah) -->
+                        <g id="node-kepastian" class="triangle-node" onclick="selectTujuan('kepastian')">
+                            <circle cx="65" cy="275" r="44" fill="#FFFFFF" stroke="#0F1E36" stroke-width="3" class="node-circle"/>
+                            <text x="65" y="271" text-anchor="middle" class="fill-navy-900 font-bold text-[11px]">KEPASTIAN</text>
+                            <text x="65" y="286" text-anchor="middle" class="fill-slate-500 text-[10px]">Normatif</text>
+                        </g>
+
+                        <!-- Sudut 3: Kemanfaatan (Kanan Bawah) -->
+                        <g id="node-kemanfaatan" class="triangle-node" onclick="selectTujuan('kemanfaatan')">
+                            <circle cx="335" cy="275" r="44" fill="#FFFFFF" stroke="#0F1E36" stroke-width="3" class="node-circle"/>
+                            <text x="335" y="271" text-anchor="middle" class="fill-navy-900 font-bold text-[11px]">KEMANFAATAN</text>
+                            <text x="335" y="286" text-anchor="middle" class="fill-slate-500 text-[10px]">Utilitas</text>
+                        </g>
+                    </svg>
+
+                    <!-- Tombol Cepat Mobile/Aksesibilitas -->
+                    <div class="flex flex-wrap justify-center gap-2 mt-4">
+                        <button onclick="selectTujuan('keadilan')" id="btn-tujuan-keadilan" class="tujuan-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy-900 text-white transition">Keadilan</button>
+                        <button onclick="selectTujuan('kepastian')" id="btn-tujuan-kepastian" class="tujuan-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Kepastian Hukum</button>
+                        <button onclick="selectTujuan('kemanfaatan')" id="btn-tujuan-kemanfaatan" class="tujuan-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Kemanfaatan</button>
+                    </div>
+                </div>
+
+                <!-- Panel Penjelasan Detail Tujuan Hukum -->
+                <div class="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 border-t-4 border-t-gold-500">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span id="tujuan-badge" class="px-3 py-1 rounded-full bg-gold-100 text-gold-600 text-xs font-bold uppercase tracking-wider">Teori Etis (Gerechtigkeit)</span>
+                    </div>
+                    <h3 id="tujuan-title" class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mb-3">Keadilan</h3>
+                    <p id="tujuan-desc" class="text-slate-700 leading-relaxed text-sm sm:text-base mb-6">
+                        Teori Etis menekankan bahwa tujuan utama hukum semata-mata adalah mewujudkan keadilan—memberikan kepada setiap orang apa yang menjadi haknya (<em>suum cuique tribuere</em>). Hukum yang tidak adil kehilangan legitimasi moralnya.
+                    </p>
+                    
+                    <div class="bg-paper rounded-xl p-5 border border-slate-200">
+                        <div class="flex items-center gap-2 text-navy-900 font-semibold text-sm mb-2">
+                            <svg class="w-4 h-4 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            Contoh Kasus Nyata
+                        </div>
+                        <p id="tujuan-case" class="text-sm text-slate-600 leading-relaxed">
+                            Seorang hakim mempertimbangkan kondisi sosial-ekonomi terdakwa dalam kasus pencurian kecil untuk bertahan hidup, sehingga menjatuhkan hukuman yang proporsional (bukan sekadar kaku mengikuti ancaman maksimal) demi rasa keadilan substantif.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN 3: UNSUR-UNSUR HUKUM -->
+        <!-- =================================================================== -->
+        <section id="unsur" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Pilar 03</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Unsur-unsur Hukum</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Empat elemen esensial yang membedakan norma hukum dari norma sosial lainnya. Klik setiap kartu untuk melihat contoh penerapannya sehari-hari.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Kartu 1 -->
+                <div onclick="toggleUnsur(this)" class="unsur-card cursor-pointer bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:border-gold-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-serif text-3xl font-bold text-gold-500">01</span>
+                            <span class="text-xs font-medium text-slate-400 bg-slate-100 px-2.5 py-1 rounded-full">Klik detail</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Peraturan Tingkah Laku</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Mengatur pola perilaku manusia dalam pergaulan masyarakat, bukan sekadar niat di dalam hati.
+                        </p>
+                    </div>
+                    <div class="unsur-example hidden mt-4 pt-4 border-t border-slate-100 text-xs text-navy-900 bg-gold-100/60 p-3 rounded-xl">
+                        <strong>Contoh:</strong> Kewajiban pengendara motor mengenakan helm SNI dan berhenti saat lampu lalu lintas berwarna merah.
+                    </div>
+                </div>
+
+                <!-- Kartu 2 -->
+                <div onclick="toggleUnsur(this)" class="unsur-card cursor-pointer bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:border-gold-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-serif text-3xl font-bold text-gold-500">02</span>
+                            <span class="text-xs font-medium text-slate-400 bg-slate-100 px-2.5 py-1 rounded-full">Klik detail</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Dibuat Lembaga Berwenang</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Dibentuk dan disahkan oleh badan resmi negara yang memiliki kewenangan konstitusional.
+                        </p>
+                    </div>
+                    <div class="unsur-example hidden mt-4 pt-4 border-t border-slate-100 text-xs text-navy-900 bg-gold-100/60 p-3 rounded-xl">
+                        <strong>Contoh:</strong> Undang-Undang dibentuk bersama oleh DPR dan Presiden; Peraturan Daerah dibuat oleh DPRD bersama Kepala Daerah.
+                    </div>
+                </div>
+
+                <!-- Kartu 3 -->
+                <div onclick="toggleUnsur(this)" class="unsur-card cursor-pointer bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:border-gold-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-serif text-3xl font-bold text-gold-500">03</span>
+                            <span class="text-xs font-medium text-slate-400 bg-slate-100 px-2.5 py-1 rounded-full">Klik detail</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Bersifat Memaksa</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Mengikat setiap warga negara tanpa terkecuali dan dapat dipaksakan pelaksanaannya oleh aparat penegak hukum.
+                        </p>
+                    </div>
+                    <div class="unsur-example hidden mt-4 pt-4 border-t border-slate-100 text-xs text-navy-900 bg-gold-100/60 p-3 rounded-xl">
+                        <strong>Contoh:</strong> Kewajiban membayar pajak bagi wajib pajak yang memenuhi syarat; jika mangkir, negara dapat melakukan penyitaan aset.
+                    </div>
+                </div>
+
+                <!-- Kartu 4 -->
+                <div onclick="toggleUnsur(this)" class="unsur-card cursor-pointer bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:border-gold-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-serif text-3xl font-bold text-gold-500">04</span>
+                            <span class="text-xs font-medium text-slate-400 bg-slate-100 px-2.5 py-1 rounded-full">Klik detail</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Sanksi yang Tegas</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Pelanggaran terhadap aturan hukum berakibat pada sanksi nyata berupa denda, pidana penjara, atau ganti rugi.
+                        </p>
+                    </div>
+                    <div class="unsur-example hidden mt-4 pt-4 border-t border-slate-100 text-xs text-navy-900 bg-gold-100/60 p-3 rounded-xl">
+                        <strong>Contoh:</strong> Tilang elektronik (ETLE) berupa denda bagi pelanggar rambu, atau hukuman penjara bagi pelaku tindak pidana pencurian.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN 4: SUMBER HUKUM & PIRAMIDA HIERARKI -->
+        <!-- =================================================================== -->
+        <section id="sumber" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Pilar 04</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Sumber Hukum & Hierarki</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Segala sesuatu yang menimbulkan aturan-aturan yang mempunyai kekuatan mengikat, disertai tata urutan peraturan di Indonesia.
+                </p>
+            </div>
+
+            <!-- Perbandingan Sumber Materiil vs Formil -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600">1. Sumber Hukum Materiil</span>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mt-1 mb-2">Asal Isi & Substansi Hukum</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Faktor-faktor kemasyarakatan yang menentukan <strong>isi</strong> suatu aturan hukum. Meliputi nilai agama, kesusilaan, kondisi ekonomi, budaya, sejarah, dan kesadaran hukum masyarakat (misalnya Pancasila sebagai sumber dari segala sumber hukum di Indonesia).
+                    </p>
+                </div>
+                <div class="bg-navy-900 text-white rounded-2xl p-6 shadow-sm">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-400">2. Sumber Hukum Formil</span>
+                    <h3 class="font-serif text-xl font-bold text-white mt-1 mb-2">Bentuk & Tempat Ditemukannya Hukum</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Bentuk resmi yang membuat suatu aturan memiliki kekuatan hukum mengikat dan berlaku umum. Terdiri dari 5 sumber utama: <strong>Undang-Undang, Kebiasaan, Yurisprudensi, Traktat, dan Doktrin</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 5 Sumber Hukum Formil Interaktif -->
+            <div class="mb-14">
+                <h3 class="font-serif text-xl font-bold text-navy-900 mb-4">5 Sumber Hukum Formil (Klik untuk detail)</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-4" id="sumber-buttons">
+                    <button onclick="selectSumber('uu')" data-sumber="uu" class="sumber-btn p-3.5 rounded-xl text-left border transition bg-navy-900 text-white border-navy-900">
+                        <div class="text-xs text-gold-400 font-semibold">01</div>
+                        <div class="font-bold text-sm mt-0.5">Undang-Undang</div>
+                    </button>
+                    <button onclick="selectSumber('kebiasaan')" data-sumber="kebiasaan" class="sumber-btn p-3.5 rounded-xl text-left border transition bg-white text-navy-900 border-slate-200 hover:border-gold-500">
+                        <div class="text-xs text-gold-600 font-semibold">02</div>
+                        <div class="font-bold text-sm mt-0.5">Kebiasaan</div>
+                    </button>
+                    <button onclick="selectSumber('yurisprudensi')" data-sumber="yurisprudensi" class="sumber-btn p-3.5 rounded-xl text-left border transition bg-white text-navy-900 border-slate-200 hover:border-gold-500">
+                        <div class="text-xs text-gold-600 font-semibold">03</div>
+                        <div class="font-bold text-sm mt-0.5">Yurisprudensi</div>
+                    </button>
+                    <button onclick="selectSumber('traktat')" data-sumber="traktat" class="sumber-btn p-3.5 rounded-xl text-left border transition bg-white text-navy-900 border-slate-200 hover:border-gold-500">
+                        <div class="text-xs text-gold-600 font-semibold">04</div>
+                        <div class="font-bold text-sm mt-0.5">Traktat</div>
+                    </button>
+                    <button onclick="selectSumber('doktrin')" data-sumber="doktrin" class="sumber-btn p-3.5 rounded-xl text-left border transition bg-white text-navy-900 border-slate-200 hover:border-gold-500 col-span-2 sm:col-span-1">
+                        <div class="text-xs text-gold-600 font-semibold">05</div>
+                        <div class="font-bold text-sm mt-0.5">Doktrin</div>
+                    </button>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <h4 id="sumber-title" class="font-serif text-xl font-bold text-navy-900 mb-2">Undang-Undang (Statute)</h4>
+                    <p id="sumber-desc" class="text-sm sm:text-base text-slate-700 leading-relaxed mb-3">
+                        Peraturan negara yang mempunyai kekuatan hukum mengikat, diadakan dan dipelihara oleh penguasa negara. Undang-Undang dalam arti formil dibuat oleh DPR bersama Presiden, sedangkan dalam arti materiil mencakup setiap peraturan yang isinya mengikat umum.
+                    </p>
+                    <div class="text-xs sm:text-sm text-navy-900 bg-paper px-4 py-2.5 rounded-lg border border-slate-200">
+                        <strong>Contoh:</strong> <span id="sumber-example">UU No. 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP), UU Lalu Lintas dan Angkutan Jalan.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Piramida Interaktif Hierarki Peraturan Perundang-undangan (UU No. 12 Tahun 2011) -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <div class="mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600">UU No. 12 Tahun 2011 (Pasal 7 Ayat 1)</span>
+                    <h3 class="font-serif text-2xl font-bold text-navy-900 mt-1">Piramida Hierarki Peraturan Perundang-undangan RI</h3>
+                    <p class="text-sm text-slate-600 mt-1">Peraturan yang lebih rendah tidak boleh bertentangan dengan peraturan yang lebih tinggi. Klik setiap tingkat piramida untuk melihat detailnya.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Visualisasi Piramida -->
+                    <div class="lg:col-span-7 flex flex-col items-center space-y-2">
+                        <button onclick="selectHierarki(0)" data-tier="0" class="pyramid-tier w-[46%] sm:w-[40%] py-2.5 px-3 rounded-t-xl rounded-b-md bg-navy-900 text-white font-bold text-xs sm:text-sm text-center shadow ring-2 ring-gold-500">1. UUD NRI 1945</button>
+                        <button onclick="selectHierarki(1)" data-tier="1" class="pyramid-tier w-[55%] sm:w-[50%] py-2.5 px-3 rounded-md bg-navy-800 text-white font-semibold text-xs sm:text-sm text-center shadow">2. Ketetapan MPR</button>
+                        <button onclick="selectHierarki(2)" data-tier="2" class="pyramid-tier w-[64%] sm:w-[60%] py-2.5 px-3 rounded-md bg-navy-700 text-white font-semibold text-xs sm:text-sm text-center shadow">3. UU / Perppu</button>
+                        <button onclick="selectHierarki(3)" data-tier="3" class="pyramid-tier w-[73%] sm:w-[70%] py-2.5 px-3 rounded-md bg-slate-700 text-white font-semibold text-xs sm:text-sm text-center shadow">4. Peraturan Pemerintah (PP)</button>
+                        <button onclick="selectHierarki(4)" data-tier="4" class="pyramid-tier w-[82%] sm:w-[80%] py-2.5 px-3 rounded-md bg-slate-600 text-white font-semibold text-xs sm:text-sm text-center shadow">5. Peraturan Presiden (Perpres)</button>
+                        <button onclick="selectHierarki(5)" data-tier="5" class="pyramid-tier w-[91%] sm:w-[90%] py-2.5 px-3 rounded-md bg-gold-600 text-white font-semibold text-xs sm:text-sm text-center shadow">6. Perda Provinsi</button>
+                        <button onclick="selectHierarki(6)" data-tier="6" class="pyramid-tier w-full py-2.5 px-3 rounded-b-xl rounded-t-md bg-gold-500 text-navy-950 font-bold text-xs sm:text-sm text-center shadow">7. Perda Kabupaten / Kota</button>
+                    </div>
+
+                    <!-- Detail Tingkat Piramida -->
+                    <div class="lg:col-span-5 bg-paper rounded-2xl p-6 border border-slate-200">
+                        <span id="hierarki-level" class="inline-block px-2.5 py-1 rounded-md bg-navy-900 text-gold-400 text-xs font-bold mb-3">Tingkat 1 (Tertinggi)</span>
+                        <h4 id="hierarki-title" class="font-serif text-xl font-bold text-navy-900 mb-2">Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</h4>
+                        <p id="hierarki-desc" class="text-sm text-slate-700 leading-relaxed mb-4">
+                            Hukum dasar tertulis tertinggi (konstitusi) yang menjadi landasan seluruh peraturan perundang-undangan di Indonesia.
+                        </p>
+                        <div class="text-xs text-slate-600 border-t border-slate-200 pt-3">
+                            <strong>Lembaga Pembentuk:</strong> <span id="hierarki-maker" class="text-navy-900 font-medium">Majelis Permusyawaratan Rakyat (MPR)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN 5: KLASIFIKASI HUKUM -->
+        <!-- =================================================================== -->
+        <section id="klasifikasi" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Pilar 05</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Klasifikasi Hukum</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Hukum dikelompokkan berdasarkan berbagai kriteria agar mudah dipelajari dan diterapkan. Pilih tab kategori di bawah untuk membandingkannya.
+                </p>
+            </div>
+
+            <!-- Tab Filter Klasifikasi -->
+            <div class="flex flex-wrap gap-2 mb-6" id="klasifikasi-tabs">
+                <button onclick="selectKlasifikasi('isi')" data-klas="isi" class="klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-navy-900 text-white">Berdasarkan Isi</button>
+                <button onclick="selectKlasifikasi('bentuk')" data-klas="bentuk" class="klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-gold-500">Berdasarkan Bentuk</button>
+                <button onclick="selectKlasifikasi('sifat')" data-klas="sifat" class="klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-gold-500">Berdasarkan Sifat</button>
+                <button onclick="selectKlasifikasi('waktu')" data-klas="waktu" class="klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-gold-500">Berdasarkan Waktu</button>
+                <button onclick="selectKlasifikasi('tempat')" data-klas="tempat" class="klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-gold-500">Berdasarkan Tempat</button>
+                <button onclick="selectKlasifikasi('wujud')" data-klas="wujud" class="klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-gold-500">Berdasarkan Wujud</button>
+            </div>
+
+            <!-- Container Kartu Perbandingan Klasifikasi -->
+            <div id="klasifikasi-container" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Diisi dinamis oleh JavaScript -->
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- BAGIAN 6: SISTEM HUKUM DI DUNIA -->
+        <!-- =================================================================== -->
+        <section id="sistem" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Pilar 06</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Sistem Hukum di Dunia</h2>
+                </div>
+                <p class="text-slate-600 max-w-xl text-sm sm:text-base">
+                    Perbandingan empat tradisi sistem hukum utama yang berkembang di berbagai belahan dunia serta penerapannya di Indonesia.
+                </p>
+            </div>
+
+            <!-- Grid Kartu Perbandingan 4 Sistem Hukum -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <!-- Civil Law -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1">Eropa Kontinental</span>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">Civil Law</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 flex-1">
+                        <li><strong class="text-navy-900">Sumber Utama:</strong> Peraturan tertulis yang dikodifikasi (UU/Kitab UU).</li>
+                        <li><strong class="text-navy-900">Peran Hakim:</strong> Menerapkan dan menafsirkan UU (corong undang-undang).</li>
+                        <li><strong class="text-navy-900">Negara Penganut:</strong> Prancis, Jerman, Belanda, Indonesia, Jepang.</li>
+                    </ul>
+                </div>
+
+                <!-- Common Law -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1">Anglo-Saxon</span>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">Common Law</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 flex-1">
+                        <li><strong class="text-navy-900">Sumber Utama:</strong> Putusan hakim terdahulu (<em>Yurisprudensi / Precedent</em>).</li>
+                        <li><strong class="text-navy-900">Peran Hakim:</strong> Menciptakan kaidah hukum baru (<em>Judge-made law</em>) & sistem juri.</li>
+                        <li><strong class="text-navy-900">Negara Penganut:</strong> Inggris, Amerika Serikat, Australia, Singapura.</li>
+                    </ul>
+                </div>
+
+                <!-- Hukum Adat -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1">Customary Law</span>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">Hukum Adat</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 flex-1">
+                        <li><strong class="text-navy-900">Sumber Utama:</strong> Peraturan tidak tertulis yang tumbuh dan hidup di masyarakat.</li>
+                        <li><strong class="text-navy-900">Karakteristik:</strong> Tradisional, komunal, dinamis, dan mengutamakan musyawarah.</li>
+                        <li><strong class="text-navy-900">Penerapan:</strong> Hak ulayat, hukum waris adat, penyelesaian sengketa adat.</li>
+                    </ul>
+                </div>
+
+                <!-- Hukum Islam -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1">Syariah / Islamic Law</span>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">Hukum Islam</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 flex-1">
+                        <li><strong class="text-navy-900">Sumber Utama:</strong> Al-Qur'an, Hadis (Sunnah), Ijma', dan Qiyas.</li>
+                        <li><strong class="text-navy-900">Karakteristik:</strong> Mengatur hubungan manusia dengan Tuhan dan sesama manusia.</li>
+                        <li><strong class="text-navy-900">Penerapan:</strong> Peradilan Agama (perkawinan, waris, wakaf, ekonomi syariah).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Kotak Sorotan Khusus: Sistem Hukum Pluralistik di Indonesia -->
+            <div class="bg-gradient-to-r from-navy-900 to-navy-800 text-white rounded-2xl p-6 sm:p-8 shadow-lg border border-gold-500/30">
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-6">
+                    <div class="w-14 h-14 rounded-2xl bg-gold-500/20 border border-gold-400 flex items-center justify-center shrink-0">
+                        <svg class="w-7 h-7 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Sorotan Khusus Indonesia</span>
+                        <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-2">Sistem Hukum Pluralistik di Indonesia</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            Indonesia menganut <strong>sistem hukum campuran (pluralistik)</strong> yang berakar pada <strong>Civil Law</strong> (warisan kolonial Belanda melalui kodifikasi KUHP & KUHPerdata), namun tetap mengakui dan mengintegrasikan <strong>Hukum Adat</strong> (diakui Pasal 18B ayat 2 UUD 1945) serta <strong>Hukum Islam</strong> (melalui Kompilasi Hukum Islam, UU Perbankan Syariah, dan Qanun di Aceh) di bawah payung besar <strong>Pancasila</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- GLOSARIUM ASAS & ISTILAH HUKUM -->
+        <!-- =================================================================== -->
+        <section id="glosarium" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 border-b border-slate-200 pb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Referensi Cepat</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Glosarium Asas & Istilah Hukum</h2>
+                </div>
+                <!-- Input Live Search -->
+                <div class="relative w-full md:w-80">
+                    <input type="text" id="glossary-search" placeholder="Cari istilah atau asas hukum..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500 transition">
+                    <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </div>
+            </div>
+
+            <div id="glossary-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Diisi dinamis oleh JavaScript -->
+            </div>
+            <div id="glossary-empty" class="hidden text-center py-10 bg-white rounded-2xl border border-slate-200 text-slate-500 text-sm">
+                Istilah tidak ditemukan. Coba gunakan kata kunci lain seperti "Lex", "Ius", atau "Pacta".
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- KUIS INTERAKTIF UJI PEMAHAMAN -->
+        <!-- =================================================================== -->
+        <section id="kuis" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-200">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-6 mb-8">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Evaluasi Materi</span>
+                        <h2 class="font-serif text-3xl font-bold text-navy-900 mt-1">Kuis Interaktif PIH</h2>
+                        <p class="text-sm text-slate-600 mt-1">6 soal pilihan ganda yang mewakili keenam pilar Pengantar Ilmu Hukum.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-paper border border-slate-200 text-sm font-semibold text-navy-900">
+                            Skor: <span id="quiz-score" class="text-gold-600 font-bold">0</span> / 6
+                        </div>
+                        <button onclick="resetQuiz()" class="px-4 py-2 rounded-xl bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition">
+                            Ulangi Kuis
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Daftar Soal Kuis -->
+                <div id="quiz-container" class="space-y-6">
+                    <!-- Diisi dinamis oleh JavaScript -->
+                </div>
+
+                <!-- Banner Hasil Akhir -->
+                <div id="quiz-result" class="hidden mt-8 p-6 rounded-2xl bg-navy-900 text-white text-center">
+                    <h3 class="font-serif text-2xl font-bold text-gold-400 mb-2" id="quiz-result-title">Kuis Selesai!</h3>
+                    <p class="text-slate-300 text-sm sm:text-base mb-4" id="quiz-result-msg"></p>
+                    <button onclick="resetQuiz()" class="px-6 py-2.5 rounded-xl bg-gold-500 text-navy-950 font-semibold text-sm hover:bg-gold-400 transition">
+                        Coba Lagi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-gold-500/20 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <div class="font-serif font-bold text-xl text-white">Pengantar Ilmu Hukum <span class="text-gold-400">(PIH)</span></div>
+                    <p class="text-xs text-slate-400 mt-1 max-w-md">
+                        Media edukasi dan infografis interaktif untuk membantu mahasiswa hukum maupun masyarakat umum memahami fondasi dasar ilmu hukum.
+                    </p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-4 text-xs font-medium">
+                    <a href="#beranda" class="hover:text-gold-400 transition">Beranda</a>
+                    <a href="#definisi" class="hover:text-gold-400 transition">6 Pilar Materi</a>
+                    <a href="#glosarium" class="hover:text-gold-400 transition">Glosarium</a>
+                    <a href="#kuis" class="hover:text-gold-400 transition">Kuis PIH</a>
+                </div>
+            </div>
+            <div class="border-t border-white/10 mt-8 pt-6 text-center text-xs text-slate-500">
+                &copy; 2026 Infografis Edukatif Pengantar Ilmu Hukum. Disusun untuk tujuan pembelajaran.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL LIGHTBOX UNTUK PERBESAR INFOGRAFIS -->
+    <div id="infographic-modal" onclick="closeInfographicModal()" class="hidden fixed inset-0 z-50 bg-navy-950/90 backdrop-blur-sm p-4 sm:p-8 flex items-center justify-center">
+        <div onclick="event.stopPropagation()" class="relative max-w-5xl w-full bg-white rounded-2xl p-2 sm:p-3 shadow-2xl">
+            <button type="button" onclick="closeInfographicModal()" aria-label="Tutup Pratinjau Gambar" class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold shadow-lg flex items-center justify-center transition">
+                ✕
+            </button>
+            <img
+                src="https://drive.google.com/thumbnail?id=1OiNI2utSDZENMTU-U6Bg5nUXD7mnK03X&sz=w2000"
+                alt="Infografis Pengantar Ilmu Hukum Ukuran Penuh"
+                class="w-full max-h-[82vh] object-contain rounded-xl bg-paper"
+                onerror="this.onerror=null; this.src='https://placehold.co/1280x720/0F1E36/D6B87A?text=Infografis+Pengantar+Ilmu+Hukum+(PIH)';"
+            >
+        </div>
+    </div>
+
+    <!-- MODAL LIGHTBOX UNTUK PERBESAR VIDEO (RASIO ASLI 16:9) -->
+    <div id="video-modal" onclick="closeVideoModal()" class="hidden fixed inset-0 z-50 bg-navy-950/95 backdrop-blur-sm p-3 sm:p-8 flex items-center justify-center">
+        <div onclick="event.stopPropagation()" class="relative max-w-5xl w-full bg-navy-900 border border-gold-500/40 rounded-2xl p-2.5 sm:p-4 shadow-2xl">
+            <div class="flex items-center justify-between gap-2 mb-2.5 px-1">
+                <span class="text-xs sm:text-sm font-semibold text-gold-400">Video Penjelasan Pengantar Ilmu Hukum (Rasio 16:9)</span>
+                <button type="button" onclick="closeVideoModal()" aria-label="Tutup Pratinjau Video" class="w-8 h-8 rounded-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold shadow flex items-center justify-center transition">
+                    ✕
+                </button>
+            </div>
+            <div id="modal-video-wrapper" class="relative w-full aspect-video overflow-hidden rounded-xl bg-navy-950 border border-white/10">
+                <iframe
+                    id="modal-video-iframe"
+                    class="absolute top-0 left-0 border-0"
+                    src=""
+                    title="Video Penjelasan Pengantar Ilmu Hukum Ukuran Penuh"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen
+                ></iframe>
+            </div>
+            <p class="text-[11px] text-slate-400 text-center mt-2.5">
+                Tip: Miringkan layar HP (mode lanskap) atau ketuk ikon layar penuh di pojok pemutar untuk tampilan maksimal.
+            </p>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- JAVASCRIPT MURNI UNTUK SELURUH INTERAKTIVITAS -->
+    <!-- =================================================================== -->
+    <script>
+        const VIDEO_EMBED_URL = 'https://drive.google.com/file/d/1Ln9id7qQRtREOyfE34BE6IYWoZbcsrbm/preview';
+
+        // Menyesuaikan skala iframe Google Drive agar tetap utuh 16:9 (tidak ter-zoom di layar sempit)
+        function scaleDriveIframe(wrapperId, iframeId) {
+            const wrapper = document.getElementById(wrapperId);
+            const iframe = document.getElementById(iframeId);
+            if (!wrapper || !iframe) return;
+
+            const boxWidth = wrapper.clientWidth;
+            if (boxWidth <= 0) return;
+
+            const baseWidth = 640;
+            const baseHeight = 360;
+
+            if (boxWidth < baseWidth) {
+                const scale = boxWidth / baseWidth;
+                iframe.style.width = baseWidth + 'px';
+                iframe.style.height = baseHeight + 'px';
+                iframe.style.transformOrigin = 'top left';
+                iframe.style.transform = `scale(${scale})`;
+            } else {
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
+                iframe.style.transform = 'none';
+            }
+        }
+
+        function syncAllVideoFrames() {
+            scaleDriveIframe('pih-video-wrapper', 'pih-video-iframe');
+            scaleDriveIframe('modal-video-wrapper', 'modal-video-iframe');
+        }
+
+        window.addEventListener('load', syncAllVideoFrames);
+        window.addEventListener('resize', syncAllVideoFrames);
+        document.addEventListener('DOMContentLoaded', syncAllVideoFrames);
+
+        // 0. INTERAKSI MEDIA (LIGHTBOX INFOGRAFIS & VIDEO)
+        function openInfographicModal() {
+            const modal = document.getElementById('infographic-modal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeInfographicModal() {
+            const modal = document.getElementById('infographic-modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function openVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const cardIframe = document.getElementById('pih-video-iframe');
+            const modalIframe = document.getElementById('modal-video-iframe');
+
+            // Hentikan pemutaran di kartu kecil agar tidak bertumpuk suaranya
+            cardIframe.src = '';
+            modalIframe.src = VIDEO_EMBED_URL;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+
+            requestAnimationFrame(() => {
+                scaleDriveIframe('modal-video-wrapper', 'modal-video-iframe');
+            });
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const cardIframe = document.getElementById('pih-video-iframe');
+            const modalIframe = document.getElementById('modal-video-iframe');
+
+            if (modal.classList.contains('hidden')) return;
+            modalIframe.src = '';
+            cardIframe.src = VIDEO_EMBED_URL;
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+
+            requestAnimationFrame(() => {
+                scaleDriveIframe('pih-video-wrapper', 'pih-video-iframe');
+            });
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeInfographicModal();
+                closeVideoModal();
+            }
+        });
+
+        // 1. INDIKATOR PROGRES MEMBACA & MENU MOBILE
+        window.addEventListener('scroll', () => {
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+            document.getElementById('reading-progress-bar').style.width = progress + '%';
+        });
+
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        // 2. DATA & INTERAKSI BAGIAN 1: PENDAPAT PARA AHLI
+        const expertsData = {
+            sudikno: {
+                initials: 'SM',
+                name: 'Prof. Dr. Sudikno Mertokusumo, S.H.',
+                role: 'Pakar Hukum Indonesia & Guru Besar UGM',
+                quote: '"Hukum adalah keseluruhan kumpulan peraturan-peraturan atau kaidah-kaidah dalam suatu kehidupan bersama: keseluruhan peraturan tentang tingkah laku yang berlaku dalam suatu kehidupan bersama, yang dapat dipaksakan pelaksanaannya dengan suatu sanksi."',
+                focus: 'Menekankan hukum sebagai kaidah hidup bersama yang pelaksanaannya dapat dipaksakan melalui sanksi.'
+            },
+            utrecht: {
+                initials: 'EU',
+                name: 'Drs. E. Utrecht, S.H.',
+                role: 'Ahli Hukum Tata Negara & Administrasi',
+                quote: '"Hukum adalah himpunan peraturan-peraturan (perintah-perintah dan larangan-larangan) yang mengurus tata tertib suatu masyarakat dan karena itu harus ditaati oleh masyarakat itu."',
+                focus: 'Menitikberatkan hukum sebagai himpunan perintah dan larangan demi menjaga tata tertib masyarakat.'
+            },
+            amin: {
+                initials: 'SA',
+                name: 'S.M. Amin, S.H.',
+                role: 'Ahli Hukum & Tokoh Nasional Indonesia',
+                quote: '"Hukum adalah kumpulan-kumpulan peraturan yang terdiri dari norma dan sanksi-sanksi itu disebut hukum, dan tujuan hukum itu adalah mengadakan ketatatertiban dalam pergaulan manusia, sehingga keamanan dan ketertiban terpelihara."',
+                focus: 'Menggabungkan unsur norma, sanksi, serta tujuan utama berupa keamanan dan ketertiban pergaulan.'
+            },
+            kant: {
+                initials: 'IK',
+                name: 'Immanuel Kant',
+                role: 'Filsuf Modern Jerman',
+                quote: '"Hukum ialah keseluruhan syarat-syarat yang dengan ini kehendak bebas dari orang yang satu dapat menyesuaikan diri dengan kehendak bebas dari orang yang lain, menuruti peraturan hukum tentang kemerdekaan."',
+                focus: 'Memandang hukum sebagai penyeimbang kebebasan individu agar tidak saling berbenturan.'
+            }
+        };
+
+        document.querySelectorAll('.expert-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const key = btn.getAttribute('data-expert');
+                const data = expertsData[key];
+                if (!data) return;
+
+                // Update tombol aktif
+                document.querySelectorAll('.expert-btn').forEach(b => {
+                    b.className = 'expert-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white/10 text-slate-200 hover:bg-white/20';
+                });
+                btn.className = 'expert-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-gold-500 text-navy-950';
+
+                // Update konten
+                document.getElementById('expert-initials').textContent = data.initials;
+                document.getElementById('expert-name').textContent = data.name;
+                document.getElementById('expert-role').textContent = data.role;
+                document.getElementById('expert-quote').textContent = data.quote;
+                document.getElementById('expert-focus').textContent = data.focus;
+            });
+        });
+
+        // 3. DATA & INTERAKSI BAGIAN 2: SEGITIGA TUJUAN HUKUM (GUSTAV RADBRUCH)
+        const tujuanData = {
+            keadilan: {
+                badge: 'Teori Etis (Gerechtigkeit)',
+                title: 'Keadilan',
+                desc: 'Teori Etis menekankan bahwa tujuan utama hukum semata-mata adalah mewujudkan keadilan—memberikan kepada setiap orang apa yang menjadi haknya (suum cuique tribuere). Hukum yang tidak adil kehilangan legitimasi moralnya.',
+                caseText: 'Seorang hakim mempertimbangkan kondisi sosial-ekonomi terdakwa dalam kasus pencurian kecil untuk bertahan hidup, sehingga menjatuhkan hukuman yang proporsional (bukan sekadar kaku mengikuti ancaman maksimal) demi rasa keadilan substantif.'
+            },
+            kepastian: {
+                badge: 'Teori Normatif-Dogmatis (Rechtssicherheit)',
+                title: 'Kepastian Hukum',
+                desc: 'Kepastian hukum berarti aturan hukum harus jelas, tertulis, tidak multitafsir, dan ditegakkan secara konsisten. Masyarakat dapat memprediksi konsekuensi hukum dari setiap tindakannya sehingga tidak terjadi kesewenang-wenangan.',
+                caseText: 'Penerapan asas legalitas dalam hukum pidana: seseorang tidak dapat dipidana jika perbuatannya belum diatur sebagai tindak pidana dalam undang-undang sebelum perbuatan itu dilakukan.'
+            },
+            kemanfaatan: {
+                badge: 'Teori Utilitas (Zweckmäßigkeit)',
+                title: 'Kemanfaatan',
+                desc: 'Dipopulerkan oleh Jeremy Bentham, teori ini menyatakan bahwa hukum bertujuan memberikan kebahagiaan dan manfaat sebesar-besarnya bagi sebanyak mungkin orang (the greatest happiness for the greatest number).',
+                caseText: 'Kebijakan pembebasan lahan untuk pembangunan jalan tol atau fasilitas umum dengan ganti rugi yang layak bagi pemilik tanah, demi kelancaran ekonomi dan mobilitas jutaan warga.'
+            }
+        };
+
+        function selectTujuan(key) {
+            const data = tujuanData[key];
+            if (!data) return;
+
+            // Update panel teks
+            document.getElementById('tujuan-badge').textContent = data.badge;
+            document.getElementById('tujuan-title').textContent = data.title;
+            document.getElementById('tujuan-desc').textContent = data.desc;
+            document.getElementById('tujuan-case').textContent = data.caseText;
+
+            // Reset style SVG nodes & pills
+            ['keadilan', 'kepastian', 'kemanfaatan'].forEach(k => {
+                const node = document.getElementById('node-' + k);
+                const circle = node.querySelector('circle');
+                const texts = node.querySelectorAll('text');
+                const pill = document.getElementById('btn-tujuan-' + k);
+
+                if (k === key) {
+                    circle.setAttribute('fill', '#0F1E36');
+                    circle.setAttribute('stroke', '#C5A059');
+                    circle.setAttribute('stroke-width', '4');
+                    texts[0].setAttribute('class', 'fill-white font-bold text-xs');
+                    texts[1].setAttribute('class', 'fill-gold-400 text-[10px]');
+                    pill.className = 'tujuan-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy-900 text-white transition';
+                } else {
+                    circle.setAttribute('fill', '#FFFFFF');
+                    circle.setAttribute('stroke', '#0F1E36');
+                    circle.setAttribute('stroke-width', '3');
+                    texts[0].setAttribute('class', 'fill-navy-900 font-bold text-[11px]');
+                    texts[1].setAttribute('class', 'fill-slate-500 text-[10px]');
+                    pill.className = 'tujuan-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+                }
+            });
+        }
+
+        // 4. INTERAKSI BAGIAN 3: TOGGLE CONTOH UNSUR HUKUM
+        function toggleUnsur(cardEl) {
+            const exampleBox = cardEl.querySelector('.unsur-example');
+            exampleBox.classList.toggle('hidden');
+            cardEl.classList.toggle('ring-2');
+            cardEl.classList.toggle('ring-gold-500');
+        }
+
+        // 5. DATA & INTERAKSI BAGIAN 4: SUMBER HUKUM FORMIL & HIERARKI
+        const sumberData = {
+            uu: {
+                title: 'Undang-Undang (Statute)',
+                desc: 'Peraturan negara yang mempunyai kekuatan hukum mengikat, diadakan dan dipelihara oleh penguasa negara. Undang-Undang dalam arti formil dibuat oleh DPR bersama Presiden, sedangkan dalam arti materiil mencakup setiap peraturan yang isinya mengikat umum.',
+                example: 'UU No. 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP), UU Lalu Lintas dan Angkutan Jalan.'
+            },
+            kebiasaan: {
+                title: 'Kebiasaan (Custom)',
+                desc: 'Perbuatan manusia yang dilakukan berulang-ulang dalam hal yang sama sehingga diterima masyarakat sebagai aturan yang wajib dipatuhi (opinio necessitatis).',
+                example: 'Hukum adat mengenai pembagian hasil pertanian atau tata cara musyawarah desa yang diakui dalam praktik hukum.'
+            },
+            yurisprudensi: {
+                title: 'Yurisprudensi (Putusan Hakim)',
+                desc: 'Putusan hakim terdahulu yang telah berkekuatan hukum tetap dan diikuti oleh hakim-hakim berikutnya dalam memutus perkara yang serupa, terutama ketika undang-undang belum mengaturnya secara jelas.',
+                example: 'Putusan Mahkamah Agung RI yang menjadi pedoman hakim di seluruh Indonesia dalam sengketa waris atau perbuatan melawan hukum.'
+            },
+            traktat: {
+                title: 'Traktat (Perjanjian Internasional)',
+                desc: 'Perjanjian yang diadakan oleh dua negara (bilateral) atau lebih (multilateral) yang mengikat negara-negara peserta dan warga negaranya setelah diratifikasi.',
+                example: 'Konvensi Hukum Laut PBB (UNCLOS 1982) yang diratifikasi Indonesia, atau perjanjian ekstradisi antarnegara.'
+            },
+            doktrin: {
+                title: 'Doktrin (Pendapat Ahli Hukum)',
+                desc: 'Pendapat para sarjana atau ahli hukum terkemuka yang memiliki pengaruh besar dan sering dijadikan rujukan oleh hakim dalam menyusun pertimbangan putusan pengadilan.',
+                example: 'Ajaran Trias Politica oleh Montesquieu atau teori tujuan hukum oleh Gustav Radbruch.'
+            }
+        };
+
+        function selectSumber(key) {
+            const data = sumberData[key];
+            if (!data) return;
+
+            document.getElementById('sumber-title').textContent = data.title;
+            document.getElementById('sumber-desc').textContent = data.desc;
+            document.getElementById('sumber-example').textContent = data.example;
+
+            document.querySelectorAll('.sumber-btn').forEach(btn => {
+                const isSelected = btn.getAttribute('data-sumber') === key;
+                const numDiv = btn.querySelector('div:first-child');
+                if (isSelected) {
+                    btn.className = 'sumber-btn p-3.5 rounded-xl text-left border transition bg-navy-900 text-white border-navy-900';
+                    numDiv.className = 'text-xs text-gold-400 font-semibold';
+                } else {
+                    btn.className = 'sumber-btn p-3.5 rounded-xl text-left border transition bg-white text-navy-900 border-slate-200 hover:border-gold-500';
+                    numDiv.className = 'text-xs text-gold-600 font-semibold';
+                }
+            });
+        }
+
+        const hierarkiData = [
+            {
+                level: 'Tingkat 1 (Tertinggi)',
+                title: 'Undang-Undang Dasar Negara Republik Indonesia Tahun 1945',
+                desc: 'Hukum dasar tertulis tertinggi (konstitusi) yang menjadi landasan seluruh peraturan perundang-undangan di Indonesia.',
+                maker: 'Majelis Permusyawaratan Rakyat (MPR)'
+            },
+            {
+                level: 'Tingkat 2',
+                title: 'Ketetapan Majelis Permusyawaratan Rakyat (Tap MPR)',
+                desc: 'Putusan MPR yang ditetapkan dalam sidang MPR dan masih berlaku sesuai ketentuan ketatanegaraan.',
+                maker: 'Majelis Permusyawaratan Rakyat (MPR)'
+            },
+            {
+                level: 'Tingkat 3',
+                title: 'Undang-Undang (UU) / Peraturan Pemerintah Pengganti UU (Perppu)',
+                desc: 'UU dibentuk untuk mengatur materi muatan penting secara nasional. Perppu ditetapkan Presiden dalam hal ihwal kegentingan yang memaksa.',
+                maker: 'DPR bersama Presiden (UU) / Presiden (Perppu)'
+            },
+            {
+                level: 'Tingkat 4',
+                title: 'Peraturan Pemerintah (PP)',
+                desc: 'Peraturan yang ditetapkan oleh Presiden untuk menjalankan Undang-Undang sebagaimana mestinya.',
+                maker: 'Presiden Republik Indonesia'
+            },
+            {
+                level: 'Tingkat 5',
+                title: 'Peraturan Presiden (Perpres)',
+                desc: 'Peraturan yang ditetapkan Presiden untuk menjalankan perintah peraturan yang lebih tinggi atau dalam menyelenggarakan kekuasaan pemerintahan.',
+                maker: 'Presiden Republik Indonesia'
+            },
+            {
+                level: 'Tingkat 6',
+                title: 'Peraturan Daerah (Perda) Provinsi',
+                desc: 'Peraturan yang berlaku di wilayah provinsi tertentu untuk menyelenggarakan otonomi daerah dan tugas pembantuan.',
+                maker: 'DPRD Provinsi bersama Gubernur'
+            },
+            {
+                level: 'Tingkat 7',
+                title: 'Peraturan Daerah (Perda) Kabupaten / Kota',
+                desc: 'Peraturan yang berlaku khusus di wilayah kabupaten atau kota sesuai kebutuhan dan kekhasan daerah setempat.',
+                maker: 'DPRD Kabupaten/Kota bersama Bupati/Wali Kota'
+            }
+        ];
+
+        function selectHierarki(index) {
+            const data = hierarkiData[index];
+            if (!data) return;
+
+            document.getElementById('hierarki-level').textContent = data.level;
+            document.getElementById('hierarki-title').textContent = data.title;
+            document.getElementById('hierarki-desc').textContent = data.desc;
+            document.getElementById('hierarki-maker').textContent = data.maker;
+
+            document.querySelectorAll('.pyramid-tier').forEach((btn, idx) => {
+                if (idx === index) {
+                    btn.classList.add('ring-2', 'ring-gold-500', 'scale-[1.02]');
+                } else {
+                    btn.classList.remove('ring-2', 'ring-gold-500', 'scale-[1.02]');
+                }
+            });
+        }
+
+        // 6. DATA & INTERAKSI BAGIAN 5: KLASIFIKASI HUKUM
+        const klasifikasiData = {
+            isi: [
+                {
+                    title: 'Hukum Publik',
+                    subtitle: 'Mengatur kepentingan umum & negara',
+                    desc: 'Hukum yang mengatur hubungan antara negara dengan alat perlengkapannya, atau antara negara dengan warga negaranya demi kepentingan umum.',
+                    example: 'Hukum Pidana, Hukum Tata Negara (HTN), Hukum Administrasi Negara (HAN).'
+                },
+                {
+                    title: 'Hukum Privat (Sipil)',
+                    subtitle: 'Mengatur kepentingan antarindividu',
+                    desc: 'Hukum yang mengatur hubungan hukum antara orang yang satu dengan orang yang lain dengan menitikberatkan pada kepentingan perseorangan.',
+                    example: 'Hukum Perdata (perjanjian, perkawinan, waris), Hukum Dagang.'
+                }
+            ],
+            bentuk: [
+                {
+                    title: 'Hukum Tertulis',
+                    subtitle: 'Tercantum dalam peraturan resmi',
+                    desc: 'Hukum yang dicantumkan secara resmi dalam berbagai peraturan perundang-undangan, baik yang sudah dikodifikasi (dibukukan) maupun belum dikodifikasi.',
+                    example: 'KUHP, KUHPerdata (dikodifikasi); UU ITE, UU Hak Cipta (tidak dikodifikasi).'
+                },
+                {
+                    title: 'Hukum Tidak Tertulis',
+                    subtitle: 'Hidup dalam keyakinan masyarakat',
+                    desc: 'Hukum yang tidak tercantum dalam peraturan perundang-undangan negara, namun tetap diyakini dan ditaati oleh masyarakat.',
+                    example: 'Hukum Adat, Konvensi Ketatanegaraan (pidato kenegaraan Presiden setiap 16 Agustus).'
+                }
+            ],
+            sifat: [
+                {
+                    title: 'Hukum yang Memaksa (Dwingend Recht)',
+                    subtitle: 'Wajib ditaati secara mutlak',
+                    desc: 'Hukum yang dalam keadaan bagaimanapun juga harus dan mempunyai paksaan mutlak; tidak dapat dikesampingkan oleh perjanjian para pihak.',
+                    example: 'Larangan pembunuhan dalam KUHP, batas usia minimal perkawinan.'
+                },
+                {
+                    title: 'Hukum yang Mengatur (Aanvullend Recht)',
+                    subtitle: 'Dapat dikesampingkan dengan kesepakatan',
+                    desc: 'Hukum yang dapat dikesampingkan apabila pihak-pihak yang bersangkutan telah membuat peraturan sendiri dalam suatu perjanjian.',
+                    example: 'Ketentuan pembagian harta dalam perjanjian pranikah atau syarat jual beli dalam KUHPerdata.'
+                }
+            ],
+            waktu: [
+                {
+                    title: 'Ius Constitutum (Hukum Positif)',
+                    subtitle: 'Hukum yang berlaku saat ini',
+                    desc: 'Hukum yang sedang berlaku sekarang bagi suatu masyarakat tertentu dalam suatu daerah atau negara tertentu.',
+                    example: 'UUD NRI 1945, UU Cipta Kerja, dan seluruh UU yang berlaku di Indonesia hari ini.'
+                },
+                {
+                    title: 'Ius Constituendum',
+                    subtitle: 'Hukum yang dicita-citakan',
+                    desc: 'Hukum yang diharapkan atau dicita-citakan akan berlaku pada waktu yang akan datang untuk menjawab kebutuhan masyarakat.',
+                    example: 'Rancangan Undang-Undang (RUU) yang masih dibahas di DPR.'
+                }
+            ],
+            tempat: [
+                {
+                    title: 'Hukum Nasional',
+                    subtitle: 'Berlaku di dalam satu negara',
+                    desc: 'Hukum yang berlaku secara resmi di dalam wilayah kedaulatan suatu negara tertentu.',
+                    example: 'Sistem hukum positif Republik Indonesia.'
+                },
+                {
+                    title: 'Hukum Internasional',
+                    subtitle: 'Mengatur hubungan antarnegara',
+                    desc: 'Hukum yang mengatur hubungan hukum dalam dunia internasional, baik antarnegara maupun organisasi internasional.',
+                    example: 'Piagam PBB, Konvensi Jenewa, Hukum Laut Internasional.'
+                }
+            ],
+            wujud: [
+                {
+                    title: 'Hukum Objektif',
+                    subtitle: 'Berlaku umum tanpa memandang golongan',
+                    desc: 'Hukum dalam suatu negara yang berlaku secara umum dan tidak mengenai orang atau golongan tertentu saja; hanya menyebut peraturan hukum yang mengatur hubungan antarmanusia.',
+                    example: 'Aturan dalam Kitab Undang-Undang Hukum Pidana (KUHP).'
+                },
+                {
+                    title: 'Hukum Subjektif',
+                    subtitle: 'Hak dan kewajiban individu',
+                    desc: 'Hukum yang timbul dari hukum objektif dan berlaku terhadap seorang tertentu atau lebih. Hukum subjektif lazim disebut sebagai "Hak".',
+                    example: 'Hak pembeli untuk menerima barang dan hak penjual untuk menerima pembayaran.'
+                }
+            ]
+        };
+
+        function selectKlasifikasi(key) {
+            const items = klasifikasiData[key];
+            if (!items) return;
+
+            // Update tombol tab
+            document.querySelectorAll('.klas-btn').forEach(btn => {
+                if (btn.getAttribute('data-klas') === key) {
+                    btn.className = 'klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-navy-900 text-white';
+                } else {
+                    btn.className = 'klas-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-gold-500';
+                }
+            });
+
+            // Render kartu
+            const container = document.getElementById('klasifikasi-container');
+            container.innerHTML = items.map(item => `
+                <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:border-gold-500 transition">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gold-600">${item.subtitle}</span>
+                    <h3 class="font-serif text-2xl font-bold text-navy-900 mt-1 mb-3">${item.title}</h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-4">${item.desc}</p>
+                    <div class="bg-paper rounded-xl p-3.5 border border-slate-200 text-xs sm:text-sm text-navy-900">
+                        <strong>Contoh Konkret:</strong> ${item.example}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Inisialisasi tampilan awal Klasifikasi
+        selectKlasifikasi('isi');
+
+        // 7. DATA & LIVE SEARCH GLOSARIUM
+        const glossaryData = [
+            {
+                term: 'Ius Constitutum',
+                category: 'Istilah Hukum',
+                desc: 'Hukum yang telah ditetapkan dan sedang berlaku saat ini (hukum positif) di suatu negara tertentu.'
+            },
+            {
+                term: 'Ius Constituendum',
+                category: 'Istilah Hukum',
+                desc: 'Hukum yang dicita-citakan atau diharapkan akan berlaku pada masa mendatang (contoh: RUU).'
+            },
+            {
+                term: 'Lex Specialis Derogat Legi Generali',
+                category: 'Asas Preferensi',
+                desc: 'Peraturan hukum yang bersifat khusus mengesampingkan peraturan hukum yang bersifat umum.'
+            },
+            {
+                term: 'Lex Superior Derogat Legi Inferiori',
+                category: 'Asas Preferensi',
+                desc: 'Peraturan hukum yang lebih tinggi tingkatannya mengesampingkan peraturan hukum yang lebih rendah.'
+            },
+            {
+                term: 'Lex Posterior Derogat Legi Priori',
+                category: 'Asas Preferensi',
+                desc: 'Peraturan hukum yang baru mengesampingkan peraturan hukum yang lama pada tingkatan yang sama.'
+            },
+            {
+                term: 'Pacta Sunt Servanda',
+                category: 'Asas Perjanjian',
+                desc: 'Setiap perjanjian yang dibuat secara sah berlaku sebagai undang-undang bagi mereka yang membuatnya.'
+            },
+            {
+                term: 'Yurisprudensi',
+                category: 'Sumber Hukum',
+                desc: 'Putusan hakim terdahulu yang telah berkekuatan hukum tetap dan diikuti hakim lain dalam perkara serupa.'
+            },
+            {
+                term: 'Equality Before the Law',
+                category: 'Asas Konstitusi',
+                desc: 'Setiap orang memiliki kedudukan yang sama di hadapan hukum tanpa diskriminasi.'
+            },
+            {
+                term: 'Presumption of Innocence',
+                category: 'Asas Pidana',
+                desc: 'Asas praduga tak bersalah: setiap orang dianggap tidak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap.'
+            }
+        ];
+
+        function renderGlossary(filterText = '') {
+            const query = filterText.toLowerCase().trim();
+            const filtered = glossaryData.filter(item =>
+                item.term.toLowerCase().includes(query) ||
+                item.desc.toLowerCase().includes(query) ||
+                item.category.toLowerCase().includes(query)
+            );
+
+            const grid = document.getElementById('glossary-grid');
+            const emptyState = document.getElementById('glossary-empty');
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:border-gold-500 transition">
+                    <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-gold-600 bg-gold-100 px-2.5 py-0.5 rounded-full mb-2">${item.category}</span>
+                    <h3 class="font-serif text-lg font-bold text-navy-900 mb-2">${item.term}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">${item.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        document.getElementById('glossary-search').addEventListener('input', (e) => {
+            renderGlossary(e.target.value);
+        });
+
+        // Inisialisasi Glosarium
+        renderGlossary();
+
+        // 8. KUIS INTERAKTIF UJI PEMAHAMAN (6 SOAL)
+        const quizQuestions = [
+            {
+                pillar: 'Pilar 1: Definisi Hukum',
+                question: 'Siapakah ahli hukum yang mendefinisikan hukum sebagai keseluruhan syarat yang menyesuaikan kehendak bebas seseorang dengan kehendak bebas orang lain?',
+                options: ['Prof. Sudikno Mertokusumo', 'Immanuel Kant', 'E. Utrecht', 'S.M. Amin'],
+                answer: 1,
+                explanation: 'Immanuel Kant menekankan hukum sebagai penyeimbang kemerdekaan/kehendak bebas antarindividu.'
+            },
+            {
+                pillar: 'Pilar 2: Tujuan Hukum',
+                question: 'Dalam Segitiga Tujuan Hukum Gustav Radbruch, teori yang menyatakan bahwa hukum bertujuan memberikan kebahagiaan sebesar-besarnya bagi sebanyak mungkin orang disebut...',
+                options: ['Teori Etis (Keadilan)', 'Teori Normatif (Kepastian)', 'Teori Utilitas (Kemanfaatan)', 'Teori Kedaulatan'],
+                answer: 2,
+                explanation: 'Teori Utilitas (Kemanfaatan) yang dipopulerkan Jeremy Bentham menitikberatkan pada manfaat terbesar bagi masyarakat luas.'
+            },
+            {
+                pillar: 'Pilar 3: Unsur-unsur Hukum',
+                question: 'Manakah yang merupakan pembeda paling tegas antara norma hukum dengan norma kesopanan atau kesusilaan?',
+                options: ['Mengatur tingkah laku manusia', 'Tumbuh dalam masyarakat', 'Adanya sanksi tegas yang dipaksakan aparat berwenang', 'Bertujuan menciptakan ketertiban'],
+                answer: 2,
+                explanation: 'Norma hukum memiliki sanksi yang tegas, nyata, dan dapat dipaksakan pelaksanaannya oleh lembaga berwenang.'
+            },
+            {
+                pillar: 'Pilar 4: Sumber Hukum & Hierarki',
+                question: 'Berdasarkan UU No. 12 Tahun 2011, peraturan perundang-undangan yang berada tepat di bawah Undang-Undang (UU) / Perppu adalah...',
+                options: ['Ketetapan MPR', 'Peraturan Presiden (Perpres)', 'Peraturan Pemerintah (PP)', 'Peraturan Daerah Provinsi'],
+                answer: 2,
+                explanation: 'Urutan Pasal 7 ayat (1) UU No. 12/2011: UUD 1945 -> Tap MPR -> UU/Perppu -> Peraturan Pemerintah (PP) -> Perpres -> Perda Provinsi -> Perda Kab/Kota.'
+            },
+            {
+                pillar: 'Pilar 5: Klasifikasi Hukum',
+                question: 'Hukum yang sedang berlaku saat ini di suatu negara tertentu disebut juga dengan istilah...',
+                options: ['Ius Constituendum', 'Ius Constitutum', 'Lex Specialis', 'Pacta Sunt Servanda'],
+                answer: 1,
+                explanation: 'Ius Constitutum adalah hukum positif yang sedang berlaku sekarang, sedangkan Ius Constituendum adalah hukum yang dicita-citakan.'
+            },
+            {
+                pillar: 'Pilar 6: Sistem Hukum di Dunia',
+                question: 'Sistem hukum yang menjadikan putusan hakim terdahulu (yurisprudensi/precedent) sebagai sumber hukum utamanya adalah...',
+                options: ['Civil Law (Eropa Kontinental)', 'Common Law (Anglo-Saxon)', 'Hukum Adat', 'Hukum Kanonik'],
+                answer: 1,
+                explanation: 'Sistem Common Law (Anglo-Saxon) mengandalkan yurisprudensi atau asas preseden (judge-made law) sebagai sumber utama.'
+            }
+        ];
+
+        let quizScore = 0;
+        let answeredCount = 0;
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            document.getElementById('quiz-result').classList.add('hidden');
+            quizScore = 0;
+            answeredCount = 0;
+            document.getElementById('quiz-score').textContent = '0';
+
+            container.innerHTML = quizQuestions.map((q, qIdx) => `
+                <div class="p-5 sm:p-6 rounded-2xl bg-paper border border-slate-200" id="q-card-${qIdx}">
+                    <div class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1">${q.pillar}</div>
+                    <h3 class="font-semibold text-navy-900 text-base sm:text-lg mb-4">${qIdx + 1}. ${q.question}</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="q-options-${qIdx}">
+                        ${q.options.map((opt, optIdx) => `
+                            <button onclick="answerQuiz(${qIdx}, ${optIdx})" class="quiz-opt-btn text-left px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-700 hover:border-navy-900 hover:bg-slate-50 transition">
+                                <span class="font-bold text-navy-900 mr-2">${String.fromCharCode(65 + optIdx)}.</span>${opt}
+                            </button>
+                        `).join('')}
+                    </div>
+                    <div id="q-feedback-${qIdx}" class="hidden mt-4 p-3.5 rounded-xl text-sm"></div>
+                </div>
+            `).join('');
+        }
+
+        function answerQuiz(qIdx, selectedIdx) {
+            const q = quizQuestions[qIdx];
+            const optionsContainer = document.getElementById(`q-options-${qIdx}`);
+            const buttons = optionsContainer.querySelectorAll('button');
+            const feedback = document.getElementById(`q-feedback-${qIdx}`);
+
+            // Cegah menjawab ulang soal yang sama
+            if (optionsContainer.getAttribute('data-answered') === 'true') return;
+            optionsContainer.setAttribute('data-answered', 'true');
+            answeredCount++;
+
+            const isCorrect = selectedIdx === q.answer;
+            if (isCorrect) quizScore++;
+
+            document.getElementById('quiz-score').textContent = quizScore;
+
+            buttons.forEach((btn, idx) => {
+                btn.disabled = true;
+                btn.classList.remove('hover:border-navy-900', 'hover:bg-slate-50');
+                if (idx === q.answer) {
+                    btn.className = 'text-left px-4 py-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-sm text-emerald-900 font-semibold';
+                } else if (idx === selectedIdx && !isCorrect) {
+                    btn.className = 'text-left px-4 py-3 rounded-xl bg-rose-50 border-2 border-rose-500 text-sm text-rose-900 font-semibold';
+                } else {
+                    btn.className = 'text-left px-4 py-3 rounded-xl bg-white/60 border border-slate-200 text-sm text-slate-400';
+                }
+            });
+
+            feedback.classList.remove('hidden');
+            if (isCorrect) {
+                feedback.className = 'mt-4 p-3.5 rounded-xl text-sm bg-emerald-50 text-emerald-900 border border-emerald-200';
+                feedback.innerHTML = `<strong>Benar!</strong> ${q.explanation}`;
+            } else {
+                feedback.className = 'mt-4 p-3.5 rounded-xl text-sm bg-rose-50 text-rose-900 border border-rose-200';
+                feedback.innerHTML = `<strong>Kurang tepat.</strong> ${q.explanation}`;
+            }
+
+            // Tampilkan hasil akhir jika semua 6 soal sudah dijawab
+            if (answeredCount === quizQuestions.length) {
+                const resultBox = document.getElementById('quiz-result');
+                const resultTitle = document.getElementById('quiz-result-title');
+                const resultMsg = document.getElementById('quiz-result-msg');
+                resultBox.classList.remove('hidden');
+
+                if (quizScore === 6) {
+                    resultTitle.textContent = 'Sempurna! Skor 6/6';
+                    resultMsg.textContent = 'Luar biasa! Anda telah menguasai seluruh fondasi dasar Pengantar Ilmu Hukum dengan sangat baik.';
+                } else if (quizScore >= 4) {
+                    resultTitle.textContent = `Bagus Sekali! Skor ${quizScore}/6`;
+                    resultMsg.textContent = 'Pemahaman Anda terhadap dasar-dasar ilmu hukum sudah sangat kuat. Tinjau kembali beberapa pilar untuk hasil sempurna.';
+                } else {
+                    resultTitle.textContent = `Terus Belajar! Skor ${quizScore}/6`;
+                    resultMsg.textContent = 'Jangan khawatir! Anda dapat membaca kembali 6 pilar materi di atas lalu mengulangi kuis ini.';
+                }
+            }
+        }
+
+        function resetQuiz() {
+            renderQuiz();
+        }
+
+        // Inisialisasi Kuis saat halaman dimuat
+        renderQuiz();
+    </script>
+</body>
+</html>
